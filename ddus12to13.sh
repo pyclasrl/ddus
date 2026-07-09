@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #
 # debian-12-to-13-upgrade.sh
-#
+# version 0.1
 # Attended, phased in-place upgrade of a *vanilla* Debian 12 (bookworm)
 # system to Debian 13 (trixie).
 #
